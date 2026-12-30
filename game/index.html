@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frostline Curling</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800" aria-label="Frostline Curling: aim, slide and sweep your stones into the house"></canvas>
+  <div id="hud-top">
+    <div class="hud-cell"><span class="hud-label">END</span><span id="hud-end" class="hud-value">1 / 4</span></div>
+    <div class="hud-cell"><span class="hud-label">HAMMER</span><span id="hud-hammer" class="hud-value">🔨 RUBY</span></div>
+    <div class="hud-cell score"><span class="hud-label">SCORE</span><span class="hud-value"><b class="ruby">RUBY <span id="score-ruby">0</span></b> — <b class="azure">AZURE <span id="score-azure">0</span></b></span></div>
+    <div class="hud-cell"><span class="hud-label">STONES</span><span id="hud-stones" class="hud-value">🔴 4 · 🔵 4</span></div>
+  </div>
+  <div id="hud-bottom">
+    <div id="power-wrap"><span class="hud-label">POWER</span><div id="power-bar"><div id="power-fill"></div></div><span id="power-num">—</span></div>
+    <div id="hud-turn">RUBY to throw</div>
+    <div id="hud-hint">Drag from the stone to aim · release to throw</div>
+  </div>
+  <div id="sweep-badge" class="hidden">🧹 SWEEPING!</div>
+  <div id="toast" class="hidden"></div>
+  <div id="overlay">
+    <div id="overlay-card">
+      <h1 id="overlay-title">FROSTLINE CURLING</h1>
+      <p id="overlay-sub">Slide · Sweep · Score</p>
+      <div id="overlay-body"></div>
+      <button id="overlay-btn">Start game</button>
+      <p class="overlay-keys">Mouse drag to aim · release to throw · hold SPACE / mouse to sweep<br>← → aim · ↑ ↓ power · P pause · M mute · R restart</p>
+    </div>
+  </div>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
